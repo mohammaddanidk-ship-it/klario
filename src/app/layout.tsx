@@ -16,7 +16,9 @@ const BRAND_TITLE = "Klarium — Understand Anything. Stay Safe. In Your Languag
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE),
-  title: { default: BRAND_TITLE, template: "%s | Klarium" },
+  // Individual page titles already include the brand where appropriate.
+  // Avoid appending "| Klarium" a second time via the global template.
+  title: { default: BRAND_TITLE, template: "%s" },
   description: BRAND_DESCRIPTION,
   applicationName: "Klarium",
   authors: [{ name: "Klarium" }],
